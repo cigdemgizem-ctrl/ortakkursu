@@ -236,7 +236,7 @@ const bolumHTML = bolumler.slice(0, 5).map(bolumKarti).join('');
 const iso8601Sure = (sn) => `PT${Math.floor(sn / 60)}M${sn % 60}S`;
 const PODCAST = {
   '@type': 'PodcastSeries', '@id': 'https://ortakkursu.com/podcast/#seri', name: 'Ortak Kürsü', url: 'https://ortakkursu.com/podcast/', inLanguage: 'tr-TR',
-  description: 'Teknolojinin, hukukun ve politikanın aynı kürsüde buluştuğu haftalık podcast.', image: 'https://ortakkursu.com/assets/logo.png',
+  description: 'Teknolojinin, hukukun ve politikanın aynı kürsüde buluştuğu, iki haftada bir yayımlanan podcast.', image: 'https://ortakkursu.com/assets/logo.png',
   author: { '@id': 'https://ortakkursu.com/#kisi' }, sameAs: [site.spotify, site.youtube, site.youtubeMusic],
 };
 const podcastBolumleri = bolumler.map((b) => ({
@@ -378,11 +378,11 @@ ${sayilar.slice(0, 7).map((x, i) => sayiKarti(x, i === 0)).join('\n')}
 </section>
 
 <section id="podcast" class="kap bolum-blok podcast">
-<div class="baslik-satir"><div><p class="ust-etiket koyu">Her Hafta</p><h2>Podcast</h2></div><a href="/podcast/" class="ok-baglanti">Tümünü gör →</a></div>
+<div class="baslik-satir"><div><p class="ust-etiket koyu">İki Haftada Bir</p><h2>Podcast</h2></div><a href="/podcast/" class="ok-baglanti">Tümünü gör →</a></div>
 <div class="podcast-ic">
 <div class="podcast-sol">
 <picture><source type="image/webp" srcset="/assets/logo-360.webp"><img src="/assets/logo-360.jpg" alt="Ortak Kürsü logosu: krem zemin üzerinde kiremit rengi daire önünde siyah bir kürsü" width="180" height="180" class="kapak"></picture>
-<p>Her hafta gündemden tek bir meseleyi farklı boyutlarıyla ve ülkemiz için ne anlama geldiğini sorgulayarak tartışıyoruz. Kaynaklar bölüm notlarında.</p>
+<p>İki haftada bir gündemden tek bir meseleyi farklı boyutlarıyla ve ülkemiz için ne anlama geldiğini sorgulayarak tartışıyoruz. Kaynaklar bölüm notlarında.</p>
 <div class="dugmeler"><a href="${esc(site.spotify)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.spotify}Spotify'da dinle</a><a href="${esc(site.youtube)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.youtube}YouTube'da izle</a><a href="${esc(site.youtubeMusic)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.youtubeMusic}YouTube Music'te dinle</a></div>
 </div>
 <ol class="bolumler">${bolumHTML}</ol>
@@ -514,5 +514,5 @@ await writeFile('dist/404.html', `${head('Sayfa bulunamadı · Ortak Kürsü', '
 await mkdir('dist/bulten', { recursive: true });
 await mkdir('dist/podcast', { recursive: true });
 await writeFile('dist/bulten/index.html', ekSayfa('/bulten/', 'Haftalık Bülten Arşivi', 'Çiğdem Gizem Okkaoğlu\'nun her pazar yayımlanan Teknoloji · Hukuk · Politika bülteninin tüm sayıları: yapay zekâ, rekabet hukuku, dijital piyasalar ve Türkiye.', 'Her Pazar', 'Haftalık Bülten', `<div class="sayilar">${sayilar.map((x) => sayiKarti(x, false)).join('\n')}</div>`, [BULTEN, bultenSayilari]));
-await writeFile('dist/podcast/index.html', ekSayfa('/podcast/', 'Podcast Bölümleri', 'Ortak Kürsü podcastinin tüm bölümleri: her hafta teknoloji, hukuk ve politikadan tek bir mesele, kaynaklarıyla ve Türkiye için ne anlama geldiğiyle.', 'Her Hafta', 'Podcast', `<div class="dugmeler" style="margin-bottom:24px"><a href="${esc(site.spotify)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.spotify}Spotify'da dinle</a><a href="${esc(site.youtube)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.youtube}YouTube'da izle</a><a href="${esc(site.youtubeMusic)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.youtubeMusic}YouTube Music'te dinle</a></div><ol class="bolumler">${bolumler.map(bolumKarti).join('')}</ol>`, [PODCAST, ...podcastBolumleri]));
+await writeFile('dist/podcast/index.html', ekSayfa('/podcast/', 'Podcast Bölümleri', 'Ortak Kürsü podcastinin tüm bölümleri: iki haftada bir teknoloji, hukuk ve politikadan tek bir mesele, kaynaklarıyla ve Türkiye için ne anlama geldiğiyle.', 'İki Haftada Bir', 'Podcast', `<div class="dugmeler" style="margin-bottom:24px"><a href="${esc(site.spotify)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.spotify}Spotify'da dinle</a><a href="${esc(site.youtube)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.youtube}YouTube'da izle</a><a href="${esc(site.youtubeMusic)}" class="dugme dugme-cerceve-koyu dugme-logo">${LOGO.youtubeMusic}YouTube Music'te dinle</a></div><ol class="bolumler">${bolumler.map(bolumKarti).join('')}</ol>`, [PODCAST, ...podcastBolumleri]));
 console.log(`Derlendi: ${sayilar.length} bülten sayısı, ${bolumler.length} podcast bölümü, ${yazilar.length} yazı.`);
