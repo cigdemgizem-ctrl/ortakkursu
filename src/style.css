@@ -86,8 +86,8 @@ a.sayi:hover .sayi-kapak img { transform: scale(1.03); }
 .sayi-ozet { color: var(--soluk); font-size: 15px; line-height: 1.55; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .sayi-ozet li { margin: 0; }
 .sayi .oku { margin-top: auto; padding-top: 6px; }
-.sayi-buyuk { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
-.sayi-buyuk .sayi-kapak { aspect-ratio: auto; min-height: 360px; height: 100%; }
+.sayi-buyuk { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: center; }
+.sayi-buyuk .sayi-kapak { aspect-ratio: 4 / 3; margin: 28px 0 28px 28px; border-radius: 10px; }
 .sayi-buyuk .sayi-govde { padding: 36px; gap: 12px; justify-content: center; }
 .sayi-buyuk .sayi-hafta { font-size: clamp(28px, 3vw, 36px); }
 .sayi-buyuk .sayi-ozet { font-size: 16px; color: var(--murekkep); }
@@ -197,7 +197,7 @@ a.yazi-baslik:hover { color: var(--kiremit-koyu); }
 
 @media (max-width: 760px) {
   .sayi-buyuk { grid-template-columns: minmax(0, 1fr); }
-  .sayi-buyuk .sayi-kapak { aspect-ratio: 16 / 9; min-height: 0; }
+  .sayi-buyuk .sayi-kapak { aspect-ratio: 16 / 9; margin: 0; border-radius: 0; }
   .sayi-buyuk .sayi-govde { padding: 24px; }
   .yazi { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .kahraman-ic { padding-top: 16px; padding-bottom: 32px; gap: 20px; }
