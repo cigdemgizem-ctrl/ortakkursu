@@ -475,7 +475,7 @@ const hakkimdaSayfa = `${head('Hakkımda · Çiğdem Gizem Okkaoğlu · Ortak K�
 <li>Ankara Atatürk Anadolu Lisesi (2009)</li>
 </ul>
 <h2><span aria-hidden="true">💼</span> İş Tecrübesi</h2>
-<p>Rekabet Kurumunda beş yıl uzman yardımcısı ve uzman olarak çalıştım. Ardından Balcıoğlu Selçuk Ardıyok Keki Avukatlık Ortaklığında Danışman, ELİG Gürkaynak Avukatlık Bürosunda Kıdemli Avukat ve Günay Erdoğan Avukatlık Bürosunda Ortak Avukat olarak beş yıl çalıştım. Hâlihazırda uluslararası bir teknoloji şirketinde Baş Hukuk Müşaviri olarak çalışıyorum. Bunun yanı sıra Toplum Çalışmaları Enstitüsünde Genel Sekreter olarak görev yapıyorum.</p>
+<p>Rekabet Kurumunda beş yıl uzman yardımcısı ve uzman olarak çalıştım. Ardından Balcıoğlu Selçuk Ardıyok Keki Avukatlık Ortaklığında Danışman, ELİG Gürkaynak Avukatlık Bürosunda Kıdemli Avukat ve Günay Erdoğan Avukatlık Bürosunda Ortak Avukat olarak beş yıl çalıştım. Hâlihazırda uluslararası bir teknoloji şirketinde Baş Hukuk Müşaviri olarak çalışıyorum. Bunun yanı sıra Toplum Çalışmaları Enstitüsünde Genel Sekreter olarak görev yapıyorum. Ayrıca Ankara Barosu Hukuk, Bilişim, İnovasyon ve Teknoloji Merkezi ile Ankara Barosu Fikri Mülkiyet ve Rekabet Kurulunda divan üyesiyim.</p>
 <p><a href="/#iletisim">İletişim →</a></p>
 </main>${alt}
 </body>
