@@ -359,5 +359,22 @@
     "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/f66a6b63-f697-4566-806e-dee027ffe64e_3000x3000",
     "ozet_yedek": "Paris'te 21 Kasım'da açıklanan bir manifesto, yapay zekânın ürettiği değerin kimde toplanacağı sorusunu dünya gündemine taşıdı.",
     "ozet": []
+  },
+  {
+    "title": "Teknoloji · Hukuk · Politika (2026/49)",
+    "subtitle": "30 Kasım – 6 Aralık 2026",
+    "post_date": "2026-12-06T12:05:24.837Z",
+    "canonical_url": "https://cigdemgizemokkaoglu.substack.com/p/teknoloji-hukuk-politika-202649",
+    "slug": "teknoloji-hukuk-politika-202649",
+    "type": "newsletter",
+    "podcast_duration": null,
+    "cover_image": "https://substackcdn.com/image/fetch/$s_!gIX2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99c38817-d51a-4a93-990a-f6eab0aed72c_770x513.webp",
+    "ozet_yedek": "",
+    "ozet": [
+      "🔐 Yapay zekâ şifrelemenin matematiğinde teorik bir zayıflık buldu; ABD hükümeti ve sekiz teknoloji şirketi “kuantum sonrası” şifrelemeye geçişin hızlanmasını istedi.",
+      "📉 Bitcoin iki yılın en düşük seviyesine indi, bankalar yeni bir güvenlik faturasıyla karşı karşıya. OECD ise yapay zekâ destekli siber saldırıları dünya ekonomisi için başlıca riskler arasında gösterdi.",
+      "🏛️ Jensen Huang iki kez Kongre’nin karşısına çıktı: Çiplerin Çin’e kaçırıldığını ilk kez kabul etti, Nvidia ise mali raporlamasındaki iç kontrol zayıflıkları nedeniyle çeyrek raporunu geciktirdi.",
+      "🇬🇧 İngiltere Başbakanı Andy Burnham, sosyal yardım sistemine yapılan siber saldırıda yapay zekâ kullanıldığına işaret eden bulgular olduğunu açıkladı ve teknolojinin insan kontrolünden çıkabileceği uyarısında bulundu. Aynı hafta Anthropic, Avam Kamarası’ndaki bir komitenin istediği bağımsız değerlendirme raporunu tam haliyle paylaşmayı reddetti."
+    ]
   }
 ]
