@@ -388,5 +388,22 @@
     "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/9c5f3f95-0386-48ae-961b-3075298ff61c_3000x3000",
     "ozet_yedek": "",
     "ozet": []
+  },
+  {
+    "title": "Teknoloji · Hukuk · Politika (2026/50)",
+    "subtitle": "7 – 13 Aralık 2026",
+    "post_date": "2026-12-13T12:03:16.960Z",
+    "canonical_url": "https://cigdemgizemokkaoglu.substack.com/p/teknoloji-hukuk-politika-202650",
+    "slug": "teknoloji-hukuk-politika-202650",
+    "type": "newsletter",
+    "podcast_duration": null,
+    "cover_image": "https://substackcdn.com/image/youtube/w_728,c_limit/_FEd1asTpdI",
+    "ozet_yedek": "",
+    "ozet": [
+      "🔐Yapay zekâ şifreleri kırmada beklenenden hızlı ilerleyince ABD bu alandaki araştırmalara sınır koymayı tartışmaya başladı, Çinli MiniMax en güçlü modelini kısıtladı, Almanya ve Estonya da kuantum bilgisayarlara dayanıklı yeni şifrelere geçişi hızlandırmaya hazırlanıyor.",
+      "🏛️ Nvidia iç kontrollerindeki zayıflığı kabul ederken CEO'su Jensen Huang üçüncü kez Kongre'ye çıkıp çiplerin Çin'e kaçırılmasını önlemek için yeni çiplerini satmak yerine kiralayacaklarını açıkladı.",
+      "⚖️ Anthropic, kendi yapay zekâ modellerinin insanlığa ciddi zarar verme ihtimalini daha önce düşündüğünden yüksek bulduğunu açıkladı; aynı gün Time dergisi şirketin CEO'su Dario Amodei'yi \"Yılın Kişisi\" seçti.",
+      "🇬🇧 İngiltere, kamu kurumlarının fidye ödemesini yasaklamayı öngören 40’tan fazla taahhüt içeren Ulusal Siber Eylem Planı’nı yayımladı."
+    ]
   }
 ]
